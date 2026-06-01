@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#CC000000">
+
+    <!-- Imagen a pantalla completa con zoom/pan -->
+    <ImageView
+        android:id="@+id/pvImagen"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="fitCenter"/>
+
+    <!-- Botón cerrar (esquina superior derecha) -->
+    <ImageButton
+        android:id="@+id/btnCerrar"
+        android:layout_width="44dp"
+        android:layout_height="44dp"
+        android:layout_gravity="top|end"
+        android:layout_margin="12dp"
+        android:src="@android:drawable/ic_menu_close_clear_cancel"
+        android:background="#88000000"
+        android:tint="#FFFFFF"
+        android:contentDescription="Cerrar"/>
+
+    <!-- Botón guardar en galería (parte inferior centrado) -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnGuardarGaleria"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="32dp"
+        android:text="💾  Guardar en galería"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#1B5E20"
+        android:paddingHorizontal="24dp"
+        android:paddingVertical="12dp"
+        style="@style/Widget.MaterialComponents.Button"/>
+
+</FrameLayout>
